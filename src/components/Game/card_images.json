@@ -1,0 +1,8 @@
+[
+  { "name": "gaara", "src": "./images/gaara.jpg", "matched": false },
+  { "name": "jiraaya", "src": "./images/jiraaya.jpg", "matched": false },
+  { "name": "kakashi", "src": "./images/kakashi.jpg", "matched": false },
+  { "name": "naruto", "src": "./images/naruto.jpg", "matched": false },
+  { "name": "saske", "src": "./images/saske.jpg", "matched": false },
+  { "name": "temari", "src": "./images/temari.jpg", "matched": false }
+]
