@@ -1,37 +1,41 @@
 # Memory Game Web App
 
-A React + Vite memory matching game built with Tailwind CSS. Players flip cards to find matching pairs while the app tracks elapsed time and flips.
+An interactive memory matching game built with React, Vite, and Tailwind CSS. Players challenge their memory by flipping cards to uncover matching pairs while the game tracks both elapsed time and total moves. Every new game features a randomized board, providing a fresh experience with each play.
 
-- Live: https://memory-game-smoky-iota.vercel.app/
+:earth_americas: https://memory-game-smoky-iota.vercel.app/
 
 ## Features
 
-- Dynamic grid selection (2x2, 3x2, 4x3, 5x2)
-- Random card shuffle for each new game
-- Flip count and timer tracking
-- Win modal when all pairs are matched
-- Responsive card grid
+- :video_game: Dynamic grid selection (2x2, 3x2, 4x3, 5x2)
+- :twisted_rightwards_arrows: Randomized card layout for every new game
+- :clock10: Real-time timer to measure completion speed
+- :1234: Flip counter to track player moves
+- :trophy: Victory modal displayed when all pairs are matched
+- :iphone: Fully responsive interface for desktop, tablet, and mobile devices
+- :zap: Fast development and optimized performance with Vite
 
-## Getting Started
+## Tech Stack
 
-1. Open a terminal in the project directory.
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-4. Open the provided local URL in your browser.
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- CSS3
 
-## Testing
+## Installation
 
-Run component tests with:
+Clone the repository and install the required dependencies.
 
-```bash
-npm run test
-```
+`npm install`
+
+Start the development server.
+
+`npm run dev`
+
+Run the component tests.
+
+`npm run test`
+
 
 ## Project Structure
 
@@ -44,6 +48,15 @@ npm run test
 - `src/components/Flips/Flips.jsx` - flips counter
 - `src/components/GridSelector/GridSelector.jsx` - grid size selection
 - `src/components/Modal/Modal.jsx` - win modal
+
+## Future Improvements
+
+- Difficulty levels
+- Leaderboard with best completion times
+- Sound effects and animations
+- Card themes and custom decks
+- Persistent high scores using local storage
+- Accessibility improvements, including keyboard navigation
 
 ## License
 
